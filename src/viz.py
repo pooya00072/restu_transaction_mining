@@ -1,4 +1,6 @@
 import matplotlib.pyplot as plt
+import seaborn as sns
+import pandas as pd
 
 
 def plot_orders_by_hour(df):
@@ -29,5 +31,41 @@ def plot_revenue_by_day(df):
     plt.title("Revenue by Day of Week")
     plt.ylabel("Total Revenue")
     plt.xticks(rotation=45)
+    plt.tight_layout()
+    plt.show()
+
+
+def plot_hour_day_heatmap(df: pd.DataFrame):
+    pivot = df.pivot_table(
+        index="day_of_week",
+        columns="hour",
+        values="transaction_id",
+        aggfunc="count"
+    )
+
+    order = ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"]
+    pivot = pivot.reindex(order)
+
+    plt.figure(figsize=(12, 6))
+    sns.heatmap(pivot, cmap="YlOrRd")
+    plt.title("Orders Heatmap (Day vs Hour)")
+    plt.tight_layout()
+    plt.show()
+
+
+def plot_revenue_heatmap(df: pd.DataFrame):
+    pivot = df.pivot_table(
+        index="day_of_week",
+        columns="hour",
+        values="total_amount",
+        aggfunc="sum"
+    )
+
+    order = ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"]
+    pivot = pivot.reindex(order)
+
+    plt.figure(figsize=(12, 6))
+    sns.heatmap(pivot, cmap="YlGnBu")
+    plt.title("Revenue Heatmap (Day vs Hour)")
     plt.tight_layout()
     plt.show()

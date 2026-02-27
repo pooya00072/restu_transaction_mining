@@ -1,0 +1,45 @@
+name,price,category
+burger,9.5,burger
+cheeseburger,10.5,burger
+double burger,12.0,burger
+chicken burger,10.0,burger
+veggie burger,9.0,burger
+bacon burger,11.5,burger
+bbq burger,11.0,burger
+sandwich,8.0,burger
+club sandwich,9.5,burger
+tuna sandwich,8.5,burger
+wrap,7.5,burger
+chicken wrap,8.5,burger
+pizza margherita,11.0,pizza
+pepperoni pizza,12.5,pizza
+hawaiian pizza,12.0,pizza
+bbq chicken pizza,13.0,pizza
+vegetarian pizza,11.5,pizza
+fries,3.5,side
+large fries,4.5,side
+sweet potato fries,4.5,side
+nuggets,5.0,side
+onion rings,4.0,side
+mozzarella sticks,5.5,side
+side salad,4.5,side
+coleslaw,3.0,side
+salad,7.0,salad
+caesar salad,8.5,salad
+greek salad,8.0,salad
+chicken caesar salad,9.5,salad
+cola,2.5,drink
+water,2.0,drink
+sparkling water,2.5,drink
+orange juice,3.0,drink
+apple juice,3.0,drink
+coffee,2.8,drink
+espresso,2.5,drink
+cappuccino,3.5,drink
+tea,2.5,drink
+milkshake,4.5,drink
+icecream,4.0,dessert
+cake,4.5,dessert
+carrotcake,4.7,dessert
+brownie,4.5,dessert
+cheesecake,5.0,dessert
