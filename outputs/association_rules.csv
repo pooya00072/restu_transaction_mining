@@ -1,0 +1,72 @@
+items_str,support,confidence,lift
+"caesar salad,coffee",0.0217,0.2194,1.2696
+"cheesecake,pepperoni pizza",0.0244,0.1750,1.2583
+"double burger,nuggets",0.0210,0.1922,1.2582
+"chicken burger,mozzarella sticks",0.0215,0.1375,1.2574
+"cheeseburger,side salad",0.0217,0.1383,1.2567
+"chicken wrap,mozzarella sticks",0.0220,0.1953,1.2480
+"nuggets,tuna sandwich",0.0215,0.1903,1.2456
+"side salad,tuna sandwich",0.0219,0.1934,1.2332
+"cheeseburger,sweet potato fries",0.0217,0.1354,1.2302
+"bacon burger,sweet potato fries",0.0212,0.1321,1.2137
+"large fries,sandwich",0.0231,0.2006,1.2106
+"chicken wrap,coleslaw",0.0224,0.1984,1.1987
+"cappuccino,club sandwich",0.0265,0.2227,1.1986
+"carrotcake,espresso",0.0299,0.1687,1.1873
+"apple juice,sandwich",0.0215,0.1867,1.1839
+"bacon burger,large fries",0.0213,0.1288,1.1832
+"burger,orange juice",0.0229,0.1319,1.1756
+"fries,sandwich",0.0215,0.1867,1.1734
+"bbq burger,coffee",0.0228,0.1317,1.1700
+"tea,veggie burger",0.0238,0.2154,1.1695
+"double burger,water",0.0236,0.1276,1.1691
+"side salad,veggie burger",0.0203,0.1833,1.1687
+"mozzarella sticks,tuna sandwich",0.0206,0.1824,1.1656
+"espresso,veggie burger",0.0228,0.2058,1.1620
+"cappuccino,carrotcake",0.0306,0.2153,1.1585
+"cheeseburger,fries",0.0203,0.1274,1.1573
+"bacon burger,orange juice",0.0219,0.1258,1.1557
+"club sandwich,large fries",0.0228,0.1373,1.1546
+"large fries,veggie burger",0.0212,0.1277,1.1545
+"pizza margherita,water",0.0297,0.1603,1.1497
+"coleslaw,wrap",0.0206,0.1899,1.1469
+"large fries,wrap",0.0206,0.1899,1.1456
+"carrotcake,milkshake",0.0283,0.1627,1.1455
+"cappuccino,large fries",0.0352,0.2124,1.1433
+"cappuccino,tuna sandwich",0.0240,0.2123,1.1424
+"double burger,large fries",0.0206,0.1245,1.1400
+"sweet potato fries,tea",0.0336,0.2098,1.1387
+"milkshake,mozzarella sticks",0.0309,0.1781,1.1382
+"espresso,sweet potato fries",0.0322,0.2009,1.1343
+"bbq burger,onion rings",0.0206,0.1275,1.1326
+"orange juice,pepperoni pizza",0.0274,0.1575,1.1325
+"apple juice,pizza margherita",0.0249,0.1786,1.1322
+"pizza margherita,side salad",0.0247,0.1773,1.1305
+"chicken wrap,sweet potato fries",0.0204,0.1276,1.1304
+"apple juice,nuggets",0.0272,0.1725,1.1293
+"cappuccino,nuggets",0.0320,0.2095,1.1277
+"club sandwich,mozzarella sticks",0.0210,0.1341,1.1272
+"icecream,water",0.0317,0.2084,1.1250
+"coffee,icecream",0.0295,0.1944,1.1247
+"cola,fries",0.0306,0.1922,1.1247
+"carrotcake,coffee",0.0276,0.1595,1.1224
+"burger,coleslaw",0.0208,0.1854,1.1201
+"brownie,vegetarian pizza",0.0226,0.1572,1.1189
+"bacon burger,cola",0.0208,0.1217,1.1188
+"icecream,tea",0.0313,0.2061,1.1188
+"cake,orange juice",0.0295,0.1697,1.1178
+"carrotcake,sparkling water",0.0288,0.1587,1.1168
+"club sandwich,coffee",0.0229,0.1327,1.1157
+"coffee,side salad",0.0302,0.1927,1.1152
+"sandwich,side salad",0.0201,0.1744,1.1119
+"side salad,sparkling water",0.0317,0.1743,1.1117
+"brownie,pepperoni pizza",0.0217,0.1544,1.1106
+"cheesecake,espresso",0.0274,0.1967,1.1106
+"apple juice,coleslaw",0.0290,0.1838,1.1101
+"coleslaw,sandwich",0.0212,0.1836,1.1093
+"club sandwich,onion rings",0.0213,0.1319,1.1086
+"apple juice,large fries",0.0288,0.1738,1.1021
+"cheesecake,orange juice",0.0267,0.1916,1.1016
+"club sandwich,sweet potato fries",0.0210,0.1310,1.1010
+"bbq chicken pizza,onion rings",0.0268,0.1659,1.1005
+"icecream,vegetarian pizza",0.0240,0.1671,1.1003
